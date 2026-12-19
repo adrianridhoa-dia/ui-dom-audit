@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Broken sample page</title>
+</head>
+<body>
+  <h1 id="title">Broken sample</h1>
+  <button onclick="notDefined()">Run</button>
+  <script>
+    var result = undefined;
+
+    function init() {
+      var missing = document.getElementById('missingId');
+      var title = document.getElementById('title');
+      if (missing) {
+        title.textContent = 'found';
+      }
+    }
+
+    init();
+  </script>
+</body>
+</html>

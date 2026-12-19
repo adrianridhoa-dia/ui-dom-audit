@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Clean sample page</title>
+</head>
+<body>
+  <h1 id="title">Counter</h1>
+  <p id="output">0</p>
+  <button id="btn" onclick="handleClick()">Add one</button>
+  <script>
+    var count = 0;
+
+    function handleClick() {
+      count = count + 1;
+      var label = document.getElementById('title');
+      var out = document.getElementById('output');
+      label.textContent = 'Counter';
+      out.textContent = String(count);
+    }
+  </script>
+</body>
+</html>
