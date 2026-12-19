@@ -1,6 +1,8 @@
 # UI DOM Audit
 
-A small static checker for single-file HTML pages. It finds three common mistakes:
+**Catch broken DOM IDs and dead inline event handlers before they turn into silent bugs.** Point this tiny, zero-dependency Python checker at one HTML file, and it verifies every `getElementById` target, every inline handler function, and any stray `undefined` text.
+
+It checks three common mistakes:
 
 1. `document.getElementById(...)` calls that point to an `id` that does not exist in the HTML.
 2. Inline event handlers such as `onclick="save()"` that call a function not defined in the same file.
